@@ -1,1 +1,1 @@
-This folder contains the configuration files for beamline detectors
+This folder contains the configuration files for beamline detectors. For each detector subsystem, there is a subfolder containing various configuration files. A symbolic link is created in the db folder to the configuration file used for online analysis using the setup_db_dir.sh bash script. 
