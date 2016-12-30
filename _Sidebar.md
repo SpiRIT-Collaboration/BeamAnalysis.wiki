@@ -5,3 +5,4 @@
 
 - macros 
    - [overview](macro overview)
+   - [Determining Configuration Parameters](configuration macros)
