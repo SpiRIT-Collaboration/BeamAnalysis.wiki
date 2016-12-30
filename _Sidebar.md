@@ -1,8 +1,9 @@
 [[Home]]
 
 - db (configuration files)
-   - [overview](db overview)
+   - [Overview](db overview)
 
-- macros 
-   - [overview](macro overview)
+- Macros 
+   - [Overview](macro overview)
    - [Determining Configuration Parameters](configuration macros)
+   - [Macros for making cuts](cut macros)
