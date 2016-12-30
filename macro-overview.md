@@ -1,0 +1,1 @@
+The macros in this folder are used for both determining parameters for configuration files and for analysis.
