@@ -1,0 +1,3 @@
+This folder contains the configuration files for beamline detectors. For each detector subsystem, there is a subfolder containing various configuration files. For different runs, we may need different configuration files. Therefore, we use a symbolic link in this folder which points to run-specific configuration files. In the event that a run is not associated with a specific configuration file, the link should point to an online analysis configuration file.
+
+The links are automatically created by the macro "runRUDF.sh", which relies on "ridf_events.txt". The bash script "setup_db_dir.sh" will create links to the online analysis configuration files for missing links.
