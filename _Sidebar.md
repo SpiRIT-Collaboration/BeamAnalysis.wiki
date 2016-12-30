@@ -3,5 +3,5 @@
 - db (configuration files)
    - [overview](db overview)
 
-- macros (configuration files)
+- macros 
    - [overview](macro overview)
