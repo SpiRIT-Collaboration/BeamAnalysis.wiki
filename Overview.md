@@ -1,3 +1,5 @@
 An overview of the beam analysis to be written here.
 
 We need to produce reconstructed root files for each run including many parameters of the beam. Using all these parameters we can make cuts, adjust configuration files, and finally produce a smaller root file including calibrated information pertinent to the TPC analysis. Information for each event should contain: Z, Mass/charge ratio, focal plane positions, magnetic rigidity, beta, and BDC information. Further, we would like to provide flags that may be useful in the analysis, such as flags for bad events, or flags for specific isotopes.
+
+To create the full root files, we use a RIDFtoROOT macro which uses various configuration files to reconstruct events from raw information. We use the configuration files which were used for online analysis as the starting point. We need to calibrate the Z and AoQ correctly in the beam PID for as many events as possible, while removing background events. We use macros to determine the values to use in configuration files. 
