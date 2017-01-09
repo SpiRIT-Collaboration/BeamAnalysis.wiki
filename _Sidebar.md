@@ -1,5 +1,6 @@
 [[Home]]
 - [Overview](Overview)
+- [Setup](Setup)
 - db (configuration files)
    - [Overview](db overview)
    - [BigRIPSPPAC](BigRIPSPPAC Config)
