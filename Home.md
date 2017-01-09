@@ -14,4 +14,4 @@ Currently, the location of ridf data files must be set manually. The macros in t
 
 ln -sf /RIDF/FOLDER/LOCATION/ ridf
 
-After this, soft links prepackaged in the repository will take care of the directing queries for ridf files to this location.
+After this, soft links prepackaged in the repository will direct queries for ridf files to this location.
