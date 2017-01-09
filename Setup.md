@@ -10,4 +10,14 @@ Currently, the location of ridf data files must be set manually. The macros in t
 
 ln -sf /RIDF/FOLDER/LOCATION/ ridf
 
+Example ridf link creation:
+
+MSU HPCC:
+
+ln -sf /mnt/research/spirit/SPIRIT_TPC/data/ridf ridf
+
+MSU Fishtank cluster:
+
+ln -sf /mnt/spirit/rawdata/ridf ridf
+
 After this, soft links prepackaged in the repository will direct queries for ridf files to this location.
