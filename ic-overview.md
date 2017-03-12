@@ -1,0 +1,1 @@
+The Ion chamber is used to determine the charge. The energy deposited in the ion chamber scales with Z. To properly calibrate this, the AoQ ratio must be approximately calibrated (set by the TOF offset).
