@@ -1,15 +1,15 @@
 [[Home]]
 - [Overview](Overview)
 - [Setup](Setup)
-- db (configuration files)
-   - [Overview](db overview)
-   - [BigRIPSPPAC](BigRIPSPPAC Config)
+- db (configuration-files)
+   - [Overview](db-overview)
+   - [BigRIPSPPAC](BigRIPSPPAC-Config)
 
 - Macros 
    - [Overview](macro overview)
-   - [Determining Configuration Parameters](configuration macros)
-   - [Macros for making cuts](cut macros)
+   - [Determining Configuration Parameters](configuration-macros)
+   - [Macros for making cuts](cut-macros)
 
 - Analysis
-   - [AoQ](aoq overview)
-   - [Ion Chamber](ic overview)
+   - [AoQ](aoq-overview)
+   - [Ion Chamber](ic-overview)
