@@ -1,4 +1,4 @@
-An overview of the beam analysis to be written here.
+We have a final objective of producing root files of beam information to incorporate with other elements of the analysis. We want these final root files to be easy to read and use.
 
 We need to produce reconstructed root files for each run including many parameters of the beam. Using all these parameters we can make cuts, adjust configuration files, and finally produce a smaller root file including calibrated information pertinent to the TPC analysis. Information for each event should contain: Z, Mass/charge ratio, focal plane positions, magnetic rigidity, beta, and BDC information. Further, we would like to provide flags that may be useful in the analysis, such as flags for bad events, or flags for specific isotopes.
 
