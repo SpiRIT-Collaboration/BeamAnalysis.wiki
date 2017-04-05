@@ -6,7 +6,9 @@ Once cloned, source your anaroot environment so that the variable $TARTSYS is de
 
 This will be updated as needed to setup various links and make certain files as needed, including inside the macros and db folders.
 
-Currently, the location of ridf data files must be set manually. The macros in this repository expect directory structure: BeamAnalysis/ridf/SMDAQ####.ridf, so a soft link must be created to the folder containing the ridf files:
+Currently, the location of ridf data files can be set automatically for certain environments by selecting an option when prompted during the setup_dir.sh routine. 
+
+The macros in this repository expect data directory structure: BeamAnalysis/ridf/SMDAQ####.ridf, so a soft link must be created to the folder containing the ridf files:
 
 ln -sf /RIDF/FOLDER/LOCATION/ ridf
 
