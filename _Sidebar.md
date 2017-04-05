@@ -5,6 +5,7 @@
    - [Overview](db-overview)
    - [BigRIPSPPAC](BigRIPSPPAC-Config)
    - [BigRIPSPlastic](BigRIPSPlastic-Config)
+   - [BigRIPSIC](BigRIPSIC-Config)
 
 - Macros 
    - [Overview](macro-overview)
